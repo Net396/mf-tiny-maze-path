@@ -1,4 +1,4 @@
-import glob#wall-padded BFS
+import glob#wall-padded flat BFS
 t=open(glob.glob("/input/*")[0],"rb").read().split();o=[];p=1
 for _ in range(int(t[0])):
  r,c=int(t[p]),int(t[p+1]);p+=2;g=b"#"*(c+2)
